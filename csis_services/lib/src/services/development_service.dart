@@ -1,7 +1,7 @@
 class DevelopmentService {
   // Méthode qui retourne le texte
   String getDescription() {
-    return "CSIS fournit des logiciels via nos pipelines de déploiement continu et d'intégration continue.\n\n"
+    return "CSIS fournit des logiciels via nos pipelines de déploiement continu et d'intégration continue.\n"
         "Applications système : processus de création, conception, programmation, documentation, test et maintenance d'applications, frameworks ou composants logiciels. "
         "Les stratégies du CSIS utilisent divers langages, outils et méthodologies pour produire des logiciels répondant aux exigences spécifiques et résolvant les problèmes des clients.\n\n"
         "Notre équipe spécialisée définit la portée du projet, rassemble les exigences et crée un plan décrivant les objectifs, le calendrier, les ressources et les risques. "

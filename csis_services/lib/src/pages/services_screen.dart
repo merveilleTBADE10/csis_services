@@ -95,7 +95,6 @@ class _ServicesScreenState extends State<ServicesScreen> {
             fit: BoxFit.contain,
           ),
         ),
-
         //titre
         title: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
